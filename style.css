@@ -708,3 +708,506 @@ footer {
 .control-preview {
     display: none !important;
 }
+
+
+
+/* =========================================================
+   MEMUSWAP - COFFEE & CREAM FINISHING POLISH
+   Consistent styling for labels, test/output boxes, messages,
+   tables, form controls and dynamically-created content.
+   ========================================================= */
+
+:root {
+    --coffee-900: #493629;
+    --coffee-800: #654832;
+    --coffee-700: #76543B;
+    --coffee-600: #8B6245;
+    --coffee-500: #A77B55;
+    --cream-100: #FFFCF7;
+    --cream-200: #FFF9F0;
+    --cream-300: #F5EBDD;
+    --sand-200: #E9DFD0;
+    --sand-300: #E5D8C8;
+    --sand-400: #D2BFA8;
+    --sage-100: #E6EEE4;
+    --sage-700: #426B4D;
+    --rose-100: #F5E4E1;
+    --rose-700: #98534D;
+}
+
+/* Overall typography and readable text */
+body,
+.app-container,
+.main-content {
+    color: var(--coffee-900);
+}
+
+p, label, small, li, td, th, span {
+    text-shadow: none;
+}
+
+h1, h2, h3, h4, h5, h6,
+.brand h2,
+.section-heading h2,
+.memory-panel-heading h3,
+.panel-heading h3,
+.process-panel h3,
+.swap-stage h3 {
+    color: var(--coffee-900);
+}
+
+.subtitle,
+.breadcrumb,
+.section-heading p,
+.memory-panel-heading p,
+.panel-heading p,
+.panel-description,
+.form-hint,
+.capacity-control small,
+.disk-intro small,
+.empty-message,
+.history-item p,
+.history-time,
+footer {
+    color: #806F60;
+}
+
+/* Consistent cream surfaces for every major panel */
+.stat-card,
+.panel,
+.memory-panel,
+.process-panel,
+.process-table-panel,
+.swap-stage,
+.history-panel {
+    background: var(--cream-200);
+    color: var(--coffee-900);
+    border: 1px solid var(--sand-400);
+    border-radius: 14px;
+    box-shadow: 0 5px 16px rgba(73, 54, 41, 0.07);
+}
+
+/* Slightly lift cards on hover without affecting the memory blocks */
+.stat-card,
+.panel,
+.process-panel,
+.process-table-panel {
+    transition: box-shadow .2s ease, border-color .2s ease;
+}
+
+.stat-card:hover,
+.process-panel:hover,
+.process-table-panel:hover {
+    border-color: #B99A79;
+    box-shadow: 0 7px 20px rgba(73, 54, 41, 0.11);
+}
+
+/* Sidebar and navigation */
+.sidebar {
+    background: linear-gradient(180deg, #654832 0%, #513824 100%);
+    border-right: 1px solid #493321;
+}
+
+.menu-item {
+    color: #F4E8D9;
+}
+
+.menu-item:hover,
+.menu-item.active {
+    background: #A77B55;
+    color: #FFFFFF;
+}
+
+.menu-heading {
+    color: #E0C7AC;
+}
+
+.sidebar-bottom {
+    border-top: 1px solid rgba(255, 248, 239, .18);
+}
+
+.system-status {
+    color: #FFF8EF;
+}
+
+/* Small badges, tags and status indicators */
+.live-badge {
+    color: #426B4D;
+    background: #E2EBDD;
+    border: 1px solid #C6D8C1;
+}
+
+.tag,
+.tag-purple,
+.tag-blue {
+    border: 1px solid transparent;
+}
+
+.tag-purple {
+    background: #EADBC9;
+    color: #79583F;
+    border-color: #D8C2A9;
+}
+
+.tag-blue {
+    background: #DCE8EB;
+    color: #426B82;
+    border-color: #C2D7DC;
+}
+
+.status-ram {
+    color: #426B4D;
+    background: #DDE9D9;
+}
+
+.status-disk {
+    color: #426B82;
+    background: #DCE8EB;
+}
+
+.status-waiting {
+    color: #94602F;
+    background: #F3E1CB;
+}
+
+/* Form labels and controls */
+form label,
+.process-panel > label,
+.capacity-control label {
+    color: var(--coffee-800);
+    font-weight: 700;
+}
+
+input,
+select,
+textarea {
+    background: var(--cream-100);
+    color: var(--coffee-900);
+    border: 1px solid #CDB89F;
+    border-radius: 8px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #A08D7A;
+    opacity: 1;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--coffee-500);
+    box-shadow: 0 0 0 3px rgba(167, 123, 85, .18);
+}
+
+input:disabled,
+select:disabled,
+textarea:disabled {
+    background: #EFE5D8;
+    color: #95816E;
+    cursor: not-allowed;
+}
+
+/* Buttons: unified mocha appearance, retaining action colours */
+button,
+.reset-btn,
+.small-btn {
+    border-radius: 8px;
+    font-weight: 700;
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.reset-btn,
+.small-btn {
+    background: #8B6245;
+    color: #FFFCF7;
+    border: 1px solid #765037;
+}
+
+.reset-btn:hover,
+.small-btn:hover {
+    background: #654832;
+    box-shadow: 0 4px 10px rgba(73, 54, 41, .15);
+}
+
+.primary-btn {
+    background: linear-gradient(135deg, #8B6245, #A77B55);
+    color: #FFFFFF;
+    border: 1px solid #80583C;
+}
+
+.primary-btn:hover {
+    background: linear-gradient(135deg, #765037, #8B6245);
+}
+
+.swap-out-btn {
+    background: #A65E62;
+    color: #FFFFFF;
+}
+
+.swap-in-btn {
+    background: #557B61;
+    color: #FFFFFF;
+}
+
+button:disabled {
+    opacity: .48;
+    filter: grayscale(.25);
+    box-shadow: none;
+}
+
+/* RAM area and free-space block */
+.memory-container {
+    background: linear-gradient(145deg, #E8DCCB, #DCCBB6);
+    border: 1px solid #B69B7E;
+    box-shadow: inset 0 2px 8px rgba(73, 54, 41, .08);
+}
+
+.ram-scale {
+    color: #806F60;
+}
+
+.memory-foot {
+    color: #806F60;
+}
+
+.memory-foot strong {
+    color: var(--coffee-900);
+}
+
+.free-block {
+    background: #E1EBDD;
+    color: #426B4D;
+    border: 2px dashed #7C9D7D;
+}
+
+/* Secondary storage and waiting process tiles */
+.disk-intro {
+    background: #F2E7D8;
+    border: 1px solid #D2BFA8;
+}
+
+.disk-cylinder {
+    background: linear-gradient(90deg, #B99A79 0%, #D8C1A5 15%, #D8C1A5 85%, #B99A79 100%);
+    border-left: 2px solid #A17E5D;
+    border-right: 2px solid #A17E5D;
+    box-shadow: inset 10px 0 18px rgba(98, 71, 43, .15),
+                inset -10px 0 18px rgba(98, 71, 43, .15);
+}
+
+.cylinder-top {
+    background: #C6A887;
+    border-color: #A17E5D;
+}
+
+.cylinder-bottom {
+    border-color: #A17E5D;
+    border-top-color: #EAD8C2;
+}
+
+.disk-process.waiting {
+    background: #E9DCCB;
+    color: #654832;
+    border: 1px dashed #A88B6D;
+}
+
+/* Swap preview and transfer status */
+.swap-endpoint {
+    background: #F2E7D8;
+    border: 1px solid #D2BFA8;
+}
+
+.swap-endpoint strong {
+    color: var(--coffee-900);
+}
+
+.swap-endpoint small,
+.swap-motion small,
+.activity-message {
+    color: #806F60;
+}
+
+.activity-indicator {
+    color: #557B61;
+}
+
+.activity-indicator i {
+    background: #6D9B72;
+}
+
+/* Informational, notification, validation and result boxes */
+.info-box,
+.control-preview {
+    background: #F1E5D6;
+    color: #654832;
+    border: 1px solid #D4BDA3;
+    border-radius: 9px;
+}
+
+.info-box p,
+.control-preview {
+    color: #654832;
+}
+
+.notification-box {
+    background: #E6EEE4;
+    border: 1px solid #C6D8C1;
+    color: #426B4D;
+    border-radius: 9px;
+}
+
+.notification-box p {
+    color: #496456;
+}
+
+/* Generic output/test/result containers, if used by the page */
+.test-box,
+.test-case,
+.test-result,
+.test-results,
+.result-box,
+.output-box,
+.log-box,
+.message-box,
+.alert,
+.notice,
+.result,
+.output,
+.log-entry {
+    background: #F5EBDD;
+    color: #654832;
+    border: 1px solid #D2BFA8;
+    border-radius: 9px;
+}
+
+.success,
+.success-message,
+.result-success {
+    background: #E6EEE4;
+    color: #426B4D;
+    border-color: #C6D8C1;
+}
+
+.error,
+.error-message,
+.result-error {
+    background: #F5E4E1;
+    color: #98534D;
+    border-color: #E5C5BF;
+}
+
+.warning,
+.warning-message,
+.result-warning {
+    background: #F6EBD8;
+    color: #94602F;
+    border-color: #E5D0AC;
+}
+
+/* Table readability and alternating rows */
+.table-wrapper {
+    border-radius: 9px;
+}
+
+table {
+    background: #FFFCF7;
+    color: var(--coffee-900);
+}
+
+thead,
+th {
+    background: #EADBC9;
+    color: #654832;
+}
+
+th {
+    border-bottom: 1px solid #CDB89F;
+}
+
+td {
+    color: #493629;
+    border-bottom: 1px solid #E5D8C8;
+}
+
+tbody tr:nth-child(even) {
+    background: #F8F0E5;
+}
+
+tbody tr:hover {
+    background: #F0E3D2;
+}
+
+.process-id {
+    color: #8B6245;
+}
+
+/* History and activity feed */
+.history-item {
+    border-bottom: 1px solid #E5D8C8;
+}
+
+.history-icon {
+    background: #EADBC9;
+    color: #79583F;
+}
+
+.history-item h4 {
+    color: #493629;
+}
+
+.history-item p {
+    color: #806F60;
+}
+
+/* Scrollbars */
+* {
+    scrollbar-color: #B99A79 #F2E7D8;
+}
+
+*::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+}
+
+*::-webkit-scrollbar-track {
+    background: #F2E7D8;
+    border-radius: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+    background: #B99A79;
+    border: 2px solid #F2E7D8;
+    border-radius: 10px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: #8B6245;
+}
+
+/* Keep keyboard focus visible and accessible */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(167, 123, 85, .45);
+    outline-offset: 2px;
+}
+
+/* Responsive spacing remains consistent */
+@media (max-width: 720px) {
+    .sidebar-bottom {
+        border-top: 1px solid rgba(255, 248, 239, .18);
+    }
+
+    .stat-card,
+    .panel,
+    .memory-panel,
+    .process-panel,
+    .process-table-panel,
+    .swap-stage,
+    .history-panel {
+        border-radius: 12px;
+    }
+}
