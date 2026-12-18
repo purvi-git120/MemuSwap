@@ -227,3 +227,66 @@ footer { display: flex; justify-content: space-between; gap: 12px; color: #74829
     .history-time { grid-column: 2; }
     .brand p { font-size: 10px; }
 }
+
+
+/* =====================================
+   MEMUSWAP - BEIGE & BROWN THEME
+   ===================================== */
+
+/* Main Background */
+
+body {
+    background: #E8DCC8 !important;
+    color: #4B3024 !important;
+}
+
+/* Main containers */
+
+.container,
+.main-container,
+.main-content,
+.simulation-container,
+.content {
+    background-color: #F5EBDD !important;
+    color: #4B3024 !important;
+}
+
+/* Sidebar */
+
+.sidebar {
+    background: #6F4E37 !important;
+    color: #FFF8ED !important;
+}
+
+/* Headings */
+
+h1, h2, h3, h4 {
+    color: #4B3024;
+}
+
+/* Cards and panels */
+
+.card,
+.panel {
+    background: #FFF8ED !important;
+    border: 1px solid #C4A484 !important;
+    color: #4B3024 !important;
+}
+
+/* Buttons */
+
+button {
+    background-color: #8B6245;
+    color: #FFF8ED;
+    border-color: #8B6245;
+}
+
+button:hover {
+    background-color: #63452F;
+}
+
+/* Borders */
+
+hr {
+    border-color: #C4A484;
+}
